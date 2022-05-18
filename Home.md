@@ -14,3 +14,11 @@ Ran /opt/gitlab/bin/gitlab-rails runner -e production 'app = Doorkeeper::Applica
 ```
 letsencrypt_certificate[dev-gitlab...tw] (letsencrypt::http_authorization line 6) had an error: RuntimeError: acme_certificate[staging] (/opt/gitlab/embedded/cookbooks/cache/cookbooks/letsencrypt/resources/certificate.rb line 41) had an error: RuntimeError: ruby_block[create certificate for dev-gitlab...tw] (/opt/gitlab/embedded/cookbooks/cache/cookbooks/acme/resources/certificate.rb line 108) had an error: RuntimeError: [dev-gitlab...tw] Validation failed, unable to request certificate, Errors: [{url: https://acme-staging-v02.api.letsencrypt.org/acme/chall-v3/2160936038/wXimjw, status: invalid, error: {"type"=>"urn:ietf:params:acme:error:dns", "detail"=>"no valid A records found for dev-gitlab...tw; no valid AAAA records found for dev-gitlab...tw", "status"=>400}} ]
 ```
+
+# WebApp
+```
+$ lsof -i :3000
+COMMAND    PID USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
+node    178536 root   21u  IPv6 8796060      0t0  TCP *:hbci (LISTEN)
+node    178536 root   23u  IPv6 8800616      0t0  TCP dev-jenkins...tw:hbci->_gateway:63702 (ESTABLISHED)
+```
