@@ -15,6 +15,30 @@ Ran /opt/gitlab/bin/gitlab-rails runner -e production 'app = Doorkeeper::Applica
 letsencrypt_certificate[dev-gitlab...tw] (letsencrypt::http_authorization line 6) had an error: RuntimeError: acme_certificate[staging] (/opt/gitlab/embedded/cookbooks/cache/cookbooks/letsencrypt/resources/certificate.rb line 41) had an error: RuntimeError: ruby_block[create certificate for dev-gitlab...tw] (/opt/gitlab/embedded/cookbooks/cache/cookbooks/acme/resources/certificate.rb line 108) had an error: RuntimeError: [dev-gitlab...tw] Validation failed, unable to request certificate, Errors: [{url: https://acme-staging-v02.api.letsencrypt.org/acme/chall-v3/2160936038/wXimjw, status: invalid, error: {"type"=>"urn:ietf:params:acme:error:dns", "detail"=>"no valid A records found for dev-gitlab...tw; no valid AAAA records found for dev-gitlab...tw", "status"=>400}} ]
 ```
 
+# Jenkins
+
+error: No such DSL method 'post'
+
+[node vs pipeline](https://stackoverflow.com/questions/39549215/what-is-the-difference-between-a-node-stage-and-step-in-jenkins-pipelines)
+
+```
+stage("Checkout") {
+  checkout scm
+}
+
+stage("Build") {
+  node('linux') {
+    sh "make"
+  }
+  node('windows') {
+    bat "whatever"
+  }
+}
+
+stage("Upload") {
+  ...
+```
+
 # WebApp
 https://github.com/jelenajjo/express-guestbook/blob/master/app.js
 ```
