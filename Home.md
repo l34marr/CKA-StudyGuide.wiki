@@ -39,6 +39,14 @@ stage("Upload") {
   ...
 ```
 
+```
+    stage('Send Email') {
+      emailext to : "marr@gmail.com",
+      subject: "Jenkins Build ${currentBuild.currentResult}: Job ${env.JOB_NAME}",
+      recipientProviders: [[$class: 'DevelopersRecipientProvider'], [$class: 'RequesterRecipientProvider']],
+      body: "build ${env.BUILD_NUMBER}\n More info at: ${env.BUILD_URL}"
+    }
+```
 # WebApp
 https://github.com/jelenajjo/express-guestbook/blob/master/app.js
 ```
