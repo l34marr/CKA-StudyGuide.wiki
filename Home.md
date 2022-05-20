@@ -47,6 +47,22 @@ stage("Upload") {
       body: "build ${env.BUILD_NUMBER}\n More info at: ${env.BUILD_URL}"
     }
 ```
+```
+## jenkins/mailnotify.sh
+#!/usr/bin/env sh
+
+echo $PWD
+export DOCKER_CERT_PATH=$PWD
+echo $DOCKER_CERT_PATH
+
+## Jenkins Build Log
+[Pipeline] stage
+[Pipeline] { (Send Email)
+[Pipeline] sh
++ ./jenkins/mailnotify.sh
+/var/lib/jenkins/workspace/express-guestbook
+/var/lib/jenkins/workspace/express-guestbook
+```
 # WebApp
 https://github.com/jelenajjo/express-guestbook/blob/master/app.js
 ```
