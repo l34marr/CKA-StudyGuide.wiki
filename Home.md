@@ -48,6 +48,9 @@ stage("Upload") {
     }
 ```
 ```
+sh "ls -la ${pwd()}"
+```
+```
 ## jenkins/mailnotify.sh
 #!/usr/bin/env sh
 
