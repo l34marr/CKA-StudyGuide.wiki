@@ -69,8 +69,10 @@ echo $DOCKER_CERT_PATH
 # WebApp
 https://github.com/jelenajjo/express-guestbook/blob/master/app.js
 ```
+### what diff does IPv6 make?
 $ lsof -i :3000
 COMMAND    PID USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
 node    178536 root   21u  IPv6 8796060      0t0  TCP *:hbci (LISTEN)
 node    178536 root   23u  IPv6 8800616      0t0  TCP dev-jenkins...tw:hbci->_gateway:63702 (ESTABLISHED)
 ```
+[what diff does Dockerfile USER make?](https://www.cloudsigma.com/how-to-deploy-a-node-js-express-js-app-with-docker-on-ubuntu-20-04/)
