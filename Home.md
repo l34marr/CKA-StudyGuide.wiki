@@ -1,3 +1,7 @@
+# Kubernetes
+
+[Deployment Strategy](https://youtu.be/AK0f6-aumQk?t=2885)
+
 # GitLab
 ```
 Running handlers:
