@@ -1,5 +1,5 @@
 # Certification
-
+```
 CKA 與 CKAD 的差異我個人認為前者屬於平台管理者取向，CKAD 則是 RD (使用者) 取向。
 CKA 多了介紹講解整個平台的零組件分別在做什麼 (API server, Controller Manager, scheduler, etcd, kubelet, 快被淘汰的 kube-proxy)，考試範圍也包含茶包射手 (troubleshooting)、透過 kubeadm 去對 cluster 做升級、etcd backup/restore 等，兩張共同涵蓋 K8s resource 的運用。
 總之這兩張證照都還蠻推薦大家考的，不管你是 RD team 負責商業邏輯程式開發或者 Infra team 面向公司開發同仁負責維運，如同[3]小飛機大帥哥說的 #下一個基本能力就是kubectl的使用了
@@ -17,6 +17,7 @@ https://training.linuxfoundation.org/bridge-migration-2021/
 [2] 邱牛的中文課程 (個人沒買，不是考照取向) https://hiskio.com/k8scamp
 [3] 鐵人賽 - 其實我真的沒想過在美國上班也被拉來參加30天分享那些年我怎麼理解 kubernetes 的運作 https://ithelp.ithome.com.tw/users/20120317/ironman/2442
 [4] 平時前輩大大的 blog，雖然對單純考照來說可能沒有太大幫助，不過學 K8s 又不是只為了考照
+```
 
 # Kubernetes
 
