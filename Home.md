@@ -1,3 +1,23 @@
+# Certification
+
+CKA 與 CKAD 的差異我個人認為前者屬於平台管理者取向，CKAD 則是 RD (使用者) 取向。
+CKA 多了介紹講解整個平台的零組件分別在做什麼 (API server, Controller Manager, scheduler, etcd, kubelet, 快被淘汰的 kube-proxy)，考試範圍也包含茶包射手 (troubleshooting)、透過 kubeadm 去對 cluster 做升級、etcd backup/restore 等，兩張共同涵蓋 K8s resource 的運用。
+總之這兩張證照都還蠻推薦大家考的，不管你是 RD team 負責商業邏輯程式開發或者 Infra team 面向公司開發同仁負責維運，如同[3]小飛機大帥哥說的 #下一個基本能力就是kubectl的使用了
+---
+另外在[1]今年六月份的時候考照環境從原本的 PSI ExamsLocal 更改成 PSI bridge，考生現在必須下載官方提供的 secure browser 配置也從本來的純 terminal 改成[2]整個 Linux VDI 圖形化虛擬桌面，應試者只能透過裡面的瀏覽器查閱官方 docs
+缺點: 神好用的自備 bookmark 不能用啦！ (考前幾天才意識到，差點哭 XD)
+優點 (補償): 題目現在會有該題所需的 docs 連結，點一下就能在瀏覽器開啟，也能隨意多開分頁了～
+[1] Linux Foundation Proctoring Platform – Migrating to PSI Bridge
+https://training.linuxfoundation.org/bridge-migration-2021/
+[2] VDI 試用這邊請: https://killercoda.com/.../cks-cka-ckad-remote-desktop
+[3] 20221016 要如何直面到 Kubernetes 所帶來的技術能力影響 https://speakerdeck.com/.../20221016-yao-ru-he-zhi-mian...
+---
+學習的資源:
+[1] Udemy 線上課程 (全英文，附贈 kodecloud 練習 lab，大推！) https://www.udemy.com/.../certified-kubernetes.../
+[2] 邱牛的中文課程 (個人沒買，不是考照取向) https://hiskio.com/k8scamp
+[3] 鐵人賽 - 其實我真的沒想過在美國上班也被拉來參加30天分享那些年我怎麼理解 kubernetes 的運作 https://ithelp.ithome.com.tw/users/20120317/ironman/2442
+[4] 平時前輩大大的 blog，雖然對單純考照來說可能沒有太大幫助，不過學 K8s 又不是只為了考照
+
 # Kubernetes
 
 [Deployment Strategy](https://youtu.be/AK0f6-aumQk?t=2885)
